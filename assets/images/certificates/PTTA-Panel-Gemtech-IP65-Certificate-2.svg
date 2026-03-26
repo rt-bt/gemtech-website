@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1220" role="img" aria-labelledby="title desc">
+  <title id="title">PTTA Panel IP65 Certificate Placeholder</title>
+  <desc id="desc">Stylized placeholder preview for Gemtech PTTA Panel IP65 Certificate.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fbf6f4"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#b83e3a"/>
+      <stop offset="1" stop-color="#cf3134"/>
+    </linearGradient>
+  </defs>
+  <rect width="860" height="1220" fill="#f8efef"/>
+  <rect x="38" y="38" width="784" height="1144" rx="34" fill="url(#paper)" stroke="#e8d8da" stroke-width="8"/>
+  <rect x="78" y="78" width="704" height="122" rx="24" fill="url(#accent)"/>
+  <text x="430" y="132" fill="#ffffff" font-size="44" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">GEMTECH</text>
+  <text x="430" y="178" fill="#ffffff" font-size="24" font-family="Arial, sans-serif" letter-spacing="3" text-anchor="middle">COMPLETE POWER SOLUTION</text>
+
+  <text x="430" y="286" fill="#1f2940" font-size="54" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">PTTA PANEL</text>
+  <text x="430" y="352" fill="#b83e3a" font-size="92" font-family="Arial, sans-serif" font-weight="800" text-anchor="middle">IP65</text>
+  <text x="430" y="410" fill="#53607a" font-size="28" font-family="Arial, sans-serif" text-anchor="middle">Ingress Protection Compliance Certificate</text>
+
+  <rect x="102" y="474" width="656" height="2" fill="#e3d3d5"/>
+
+  <g fill="#1f2940" font-family="Arial, sans-serif">
+    <text x="126" y="548" font-size="28" font-weight="700">Certificate Scope</text>
+    <text x="126" y="594" font-size="24">PTTA panel enclosure performance and protection rating</text>
+    <text x="126" y="636" font-size="24">document issued for Gemtech panel system compliance.</text>
+
+    <text x="126" y="730" font-size="28" font-weight="700">Reference</text>
+    <text x="126" y="776" font-size="24">PTTA Panel - Gemtech IP65 Certificate</text>
+
+    <text x="126" y="870" font-size="28" font-weight="700">Status</text>
+    <text x="126" y="916" font-size="24">Certificate linked in website records.</text>
+  </g>
+
+  <rect x="102" y="986" width="250" height="104" rx="20" fill="#ffffff" stroke="#e6d6d8" stroke-width="6"/>
+  <text x="227" y="1046" fill="#b83e3a" font-size="42" font-family="Arial, sans-serif" font-weight="800" text-anchor="middle">IP65</text>
+
+  <rect x="504" y="986" width="254" height="104" rx="20" fill="#ffffff" stroke="#e6d6d8" stroke-width="6"/>
+  <text x="631" y="1046" fill="#1f2940" font-size="36" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">PTTA PANEL</text>
+</svg>
